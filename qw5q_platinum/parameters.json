@@ -6,7 +6,7 @@
     "configs": {
         "twpa": {
             "kind": "iq",
-            "frequency": 8564400000.0,
+            "frequency": 8644800000.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -320,7 +320,7 @@
         "qcm_rf2/o2/lo": {
             "kind": "oscillator",
             "frequency": 8600000000.0,
-            "power": -25.555814708581345
+            "power": -23.38
         },
         "qrm_rf/o1/mixer": {
             "kind": "mixer-offset",
