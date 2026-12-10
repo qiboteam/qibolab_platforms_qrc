@@ -5,10 +5,11 @@
                 "bare_frequency": 7216843625.552228,
                 "dressed_frequency": 7217658647.247307,
                 "depletion_time": null,
-                "bare_frequency_amplitude": 0.8
+                "bare_frequency_amplitude": 0.8,
+                "punchout_amplitude": null
             },
             "qubit": {
-                "frequency_01": 4794540632.0,
+                "frequency_01": 4794548669.0,
                 "frequency_12": 4558268326.959584,
                 "maximum_frequency": 4795026204.0,
                 "asymmetry": null,
@@ -48,8 +49,8 @@
                 2399.425387914677
             ],
             "rb_fidelity": [
-                0.9988956192913219,
-                0.0001917277728013988
+                0.9991538939830871,
+                0.00008451888002464583
             ]
         },
         "1": {
@@ -57,10 +58,11 @@
                 "bare_frequency": 7349351324.40531,
                 "dressed_frequency": 7350503778.988486,
                 "depletion_time": null,
-                "bare_frequency_amplitude": null
+                "bare_frequency_amplitude": null,
+                "punchout_amplitude": null
             },
             "qubit": {
-                "frequency_01": 4836275627.0,
+                "frequency_01": 4836205082.0,
                 "frequency_12": 4598837502.542103,
                 "maximum_frequency": 4836215562.0,
                 "asymmetry": null,
@@ -96,8 +98,8 @@
                 7031.5080475422965
             ],
             "rb_fidelity": [
-                0.9987861524490744,
-                0.00022670028091630043
+                0.9992927564287857,
+                0.00016796589089963866
             ]
         },
         "2": {
@@ -105,10 +107,11 @@
                 "bare_frequency": 7513354069.803106,
                 "dressed_frequency": 7514785887.423106,
                 "depletion_time": null,
-                "bare_frequency_amplitude": 0.8
+                "bare_frequency_amplitude": 0.8,
+                "punchout_amplitude": null
             },
             "qubit": {
-                "frequency_01": 5550914843.0,
+                "frequency_01": 5550912379.0,
                 "frequency_12": 5307639180.46136,
                 "maximum_frequency": 5551095538.0,
                 "asymmetry": null,
@@ -148,8 +151,8 @@
                 3539.7266305717444
             ],
             "rb_fidelity": [
-                0.9987686213335503,
-                0.00018780688635685564
+                0.9984077905076065,
+                0.00009805553971099238
             ]
         },
         "3": {
@@ -157,10 +160,11 @@
                 "bare_frequency": 7674389461.568263,
                 "dressed_frequency": 7676135299.979437,
                 "depletion_time": null,
-                "bare_frequency_amplitude": null
+                "bare_frequency_amplitude": null,
+                "punchout_amplitude": null
             },
             "qubit": {
-                "frequency_01": 6362790122.0,
+                "frequency_01": 6362777033.0,
                 "frequency_12": 6126341382.623346,
                 "maximum_frequency": 6363120459.0,
                 "asymmetry": null,
@@ -200,8 +204,8 @@
                 4100.311853752353
             ],
             "rb_fidelity": [
-                0.9987739514876204,
-                0.00006759165741975424
+                0.9988012760312281,
+                0.00008199050515635348
             ]
         },
         "4": {
@@ -209,10 +213,11 @@
                 "bare_frequency": 7807844669.826378,
                 "dressed_frequency": 7809564409.305292,
                 "depletion_time": null,
-                "bare_frequency_amplitude": null
+                "bare_frequency_amplitude": null,
+                "punchout_amplitude": null
             },
             "qubit": {
-                "frequency_01": 6264566364.0,
+                "frequency_01": 6264536047.0,
                 "frequency_12": 6041421968.146196,
                 "maximum_frequency": 6264922402.0,
                 "asymmetry": null,
@@ -252,11 +257,12 @@
                 4315.264122335444
             ],
             "rb_fidelity": [
-                0.9988310204997368,
-                0.00013734062494557701
+                0.9988340157631701,
+                0.00009420750369568041
             ]
         }
     },
+    "couplers": {},
     "two_qubits": {
         "0-2": {
             "rb_fidelity": [
@@ -267,7 +273,8 @@
                 0.9323317756569286,
                 0.015738760052000117
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         },
         "2-0": {
             "rb_fidelity": [
@@ -278,7 +285,8 @@
                 0.8997856852702166,
                 0.027511126623259483
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         },
         "1-2": {
             "rb_fidelity": [
@@ -289,7 +297,8 @@
                 0.9554022969863568,
                 0.02042373448751622
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         },
         "2-1": {
             "rb_fidelity": [
@@ -300,7 +309,8 @@
                 0.0,
                 null
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         },
         "2-3": {
             "rb_fidelity": [
@@ -311,7 +321,8 @@
                 0.9642409984309586,
                 0.024983685513769918
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         },
         "3-2": {
             "rb_fidelity": [
@@ -322,7 +333,8 @@
                 0.0,
                 null
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         },
         "2-4": {
             "rb_fidelity": [
@@ -333,7 +345,8 @@
                 0.9839728498731612,
                 0.0018344200344223701
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         },
         "4-2": {
             "rb_fidelity": [
@@ -344,7 +357,8 @@
                 0.0,
                 null
             ],
-            "coupling": null
+            "coupling": null,
+            "coupler": null
         }
     },
     "readout_mitigation_matrix": null,
