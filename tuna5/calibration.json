@@ -2,18 +2,18 @@
     "single_qubits": {
         "0": {
             "resonator": {
-                "bare_frequency": 7084304017.576837,
-                "dressed_frequency": 7083200000.0,
+                "bare_frequency": 7083700000.0,
+                "dressed_frequency": 7088794329.523345,
                 "depletion_time": null,
                 "bare_frequency_amplitude": null,
-                "punchout_amplitude": null
+                "punchout_amplitude": 0.4600000000000001
             },
             "qubit": {
-                "frequency_01": 5330041860.0,
+                "frequency_01": 5343219725.0,
                 "frequency_12": 5180772236.8845215,
-                "maximum_frequency": 5330251357.0,
+                "maximum_frequency": 5343418331.0,
                 "asymmetry": null,
-                "sweetspot": 0.0,
+                "sweetspot": -0.17266904977266478,
                 "flux_coefficients": [
                     -29.69457617204918,
                     0.16431615901040858,
@@ -21,24 +21,24 @@
                 ]
             },
             "readout": {
-                "fidelity": 0.8912466843501327,
-                "coupling": 499999676.1009947,
-                "effective_temperature": 0.09115933997437586,
+                "fidelity": 0.42954279770544446,
+                "coupling": 326469392.67325026,
+                "effective_temperature": 0.23638982731563737,
                 "ground_state": [
-                    0.00004557526151524954,
-                    -0.000058482399535840684
+                    4.639870369481912e-6,
+                    0.000011991546267738906
                 ],
                 "excited_state": [
-                    0.001054137743142257,
-                    -0.0009388747717757377
+                    -0.000052264520070313285,
+                    0.000011564188076785162
                 ],
                 "qudits_frequency": {
                     "1": 7086541649.726392
                 }
             },
             "t1": [
-                37431.29107613148,
-                1118.2977044311042
+                21019.018519450947,
+                1744.5015418145617
             ],
             "t2": [
                 13972.376882471097,
@@ -55,18 +55,18 @@
         },
         "1": {
             "resonator": {
-                "bare_frequency": 7268000000.0,
-                "dressed_frequency": 7277200000.0,
+                "bare_frequency": 7267200000.0,
+                "dressed_frequency": 7278683697.882848,
                 "depletion_time": null,
                 "bare_frequency_amplitude": 0.3,
-                "punchout_amplitude": null
+                "punchout_amplitude": 0.16000000000000003
             },
             "qubit": {
-                "frequency_01": 5460270414.067347,
+                "frequency_01": 5397036643.0,
                 "frequency_12": 5325140497.423292,
-                "maximum_frequency": 5467081329.0,
+                "maximum_frequency": 5398588955.0,
                 "asymmetry": null,
-                "sweetspot": -0.052028262569303964,
+                "sweetspot": -0.04115741634185213,
                 "flux_coefficients": [
                     -37.862076941346395,
                     -0.46357446768042304,
@@ -74,24 +74,24 @@
                 ]
             },
             "readout": {
-                "fidelity": 0.9111405835543767,
-                "coupling": 499999995.73583704,
-                "effective_temperature": 0.06914559810375369,
+                "fidelity": 0.4090087909323141,
+                "coupling": 152695726.49200317,
+                "effective_temperature": 0.21801045418401754,
                 "ground_state": [
-                    0.00002200303589507172,
-                    -0.00008781978072926964
+                    7.885034400534028e-6,
+                    -0.00001888542278487476
                 ],
                 "excited_state": [
-                    0.0006069234721446525,
-                    -0.0019539455099589365
+                    0.00007410796239648289,
+                    6.570502397312721e-6
                 ],
                 "qudits_frequency": {
                     "1": 7273852110.2830105
                 }
             },
             "t1": [
-                33331.73293871894,
-                801.6626010980651
+                12226.040832318078,
+                850.5683496004305
             ],
             "t2": [
                 22000.0,
@@ -108,18 +108,18 @@
         },
         "2": {
             "resonator": {
-                "bare_frequency": 7474800000.0,
-                "dressed_frequency": 7479500000.0,
+                "bare_frequency": 7475000000.0,
+                "dressed_frequency": 7480072923.677838,
                 "depletion_time": null,
                 "bare_frequency_amplitude": 0.1,
-                "punchout_amplitude": null
+                "punchout_amplitude": 0.42000000000000004
             },
             "qubit": {
-                "frequency_01": 5516974901.0,
+                "frequency_01": 5527159806.300808,
                 "frequency_12": 5407477754.538295,
-                "maximum_frequency": 5516679774.0,
+                "maximum_frequency": 5509702041.0,
                 "asymmetry": null,
-                "sweetspot": 0.0509950930894738,
+                "sweetspot": 0.048711025846864195,
                 "flux_coefficients": [
                     -37.2316676156909,
                     0.06852227518923959,
@@ -127,24 +127,24 @@
                 ]
             },
             "readout": {
-                "fidelity": 0.6472468550216539,
-                "coupling": 304335425.84609324,
-                "effective_temperature": 0.13352183051693697,
+                "fidelity": 0.2010945411539523,
+                "coupling": 213035581.24588645,
+                "effective_temperature": 0.45011442089724446,
                 "ground_state": [
-                    -0.00414229694013733,
-                    0.002979556412902687
+                    6.95745250200696e-6,
+                    1.5290481899429093e-6
                 ],
                 "excited_state": [
-                    -0.005062457319309226,
-                    0.005179879755455025
+                    3.305611598945727e-6,
+                    0.000017586755535811093
                 ],
                 "qudits_frequency": {
                     "1": 7469265900.36728
                 }
             },
             "t1": [
-                51526.337991379645,
-                3756.6521883330083
+                26211.744133263015,
+                5217.6472778953685
             ],
             "t2": [
                 24679.19191742242,
@@ -162,17 +162,17 @@
         "3": {
             "resonator": {
                 "bare_frequency": 7675000000.0,
-                "dressed_frequency": 7686000000.0,
+                "dressed_frequency": 7682469256.07003,
                 "depletion_time": null,
                 "bare_frequency_amplitude": null,
-                "punchout_amplitude": null
+                "punchout_amplitude": 0.2
             },
             "qubit": {
-                "frequency_01": 5569069995.0,
+                "frequency_01": 5564253928.0,
                 "frequency_12": 5426074487.672345,
-                "maximum_frequency": 5570081396.0,
+                "maximum_frequency": 5563859128.0,
                 "asymmetry": null,
-                "sweetspot": -0.21878559581790263,
+                "sweetspot": -0.25824395726873983,
                 "flux_coefficients": [
                     -51.008111163024196,
                     0.11906155293833003,
@@ -180,24 +180,24 @@
                 ]
             },
             "readout": {
-                "fidelity": 0.8152943017045818,
-                "coupling": 499999999.99999875,
-                "effective_temperature": 0.07801839165124828,
+                "fidelity": 0.5953259100500479,
+                "coupling": 309227941.88413334,
+                "effective_temperature": 0.21196366405608075,
                 "ground_state": [
-                    0.011963668223687036,
-                    0.010682872895795972
+                    2.840526199994539e-6,
+                    0.000035030498389096094
                 ],
                 "excited_state": [
-                    0.002844985836813662,
-                    0.0020878217978305565
+                    -0.00007080278353718192,
+                    0.00004798957166694302
                 ],
                 "qudits_frequency": {
                     "1": 7678591346.661918
                 }
             },
             "t1": [
-                58791.25369250411,
-                4481.625875960878
+                56453.468397028395,
+                9653.759671396843
             ],
             "t2": [
                 18611.962877718463,
@@ -214,18 +214,18 @@
         },
         "4": {
             "resonator": {
-                "bare_frequency": 7874700000.0,
-                "dressed_frequency": 7883000000.0,
+                "bare_frequency": 7873500000.0,
+                "dressed_frequency": 7879736153.247141,
                 "depletion_time": null,
                 "bare_frequency_amplitude": 0.1,
-                "punchout_amplitude": null
+                "punchout_amplitude": 0.9800000000000001
             },
             "qubit": {
-                "frequency_01": 5690865995.0,
+                "frequency_01": 5680081837.0,
                 "frequency_12": 5555579952.5566635,
-                "maximum_frequency": 5689317307.0,
+                "maximum_frequency": 5681164186.0,
                 "asymmetry": null,
-                "sweetspot": 0.11320679668918866,
+                "sweetspot": 0.154353344114352,
                 "flux_coefficients": [
                     -44.22853102043554,
                     0.07937541956499398,
@@ -233,24 +233,24 @@
                 ]
             },
             "readout": {
-                "fidelity": 0.8421412875744021,
-                "coupling": 339780914.5728339,
-                "effective_temperature": 0.10275462500456203,
+                "fidelity": 0.256185692116051,
+                "coupling": 499980175.76281273,
+                "effective_temperature": 0.33250958105037237,
                 "ground_state": [
-                    0.0026324467506885765,
-                    0.003459264849757244
+                    -8.080904209989524e-6,
+                    -0.000011453220210783792
                 ],
                 "excited_state": [
-                    0.007530736317234641,
-                    0.0034337553565481705
+                    3.351784919049336e-6,
+                    -0.00002933533397525935
                 ],
                 "qudits_frequency": {
                     "1": 7876975318.779125
                 }
             },
             "t1": [
-                36739.000208688616,
-                2188.4452602677407
+                34264.17300815953,
+                9020.303426299735
             ],
             "t2": [
                 15508.831674267054,
@@ -380,5 +380,5 @@
         }
     },
     "readout_mitigation_matrix": null,
-    "flux_crosstalk_matrix": "k05VTVBZAQB2AHsnZGVzY3InOiAnPGY4JywgJ2ZvcnRyYW5fb3JkZXInOiBGYWxzZSwgJ3NoYXBlJzogKDUsIDUpLCB9ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAqR+VDyh4PMvwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAisjsdQbP8PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACnSXpiQtX+PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAr4s3BoJ/CvwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB9Wome3WL+Pw=="
+    "flux_crosstalk_matrix": "k05VTVBZAQB2AHsnZGVzY3InOiAnPGY4JywgJ2ZvcnRyYW5fb3JkZXInOiBGYWxzZSwgJ3NoYXBlJzogKDUsIDUpLCB9ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAoB1gxWlsT8PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4IPH51Gn6PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC0QrNY/lj7PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP3f5Dhpz+PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADoUbeILS37Pw=="
 }

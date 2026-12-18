@@ -2,6 +2,7 @@ from qibolab import Hardware, Qubit
 from qibolab._core.instruments.qblox.cluster import Cluster
 from qibolab._core.instruments.qblox.platform import ClusterMap, Twpa
 from qibolab._core.platform.platform import QubitMap
+from qibolab.instruments.rohde_schwarz import SGS100A
 
 NAME = "tuna5"
 ADDRESS = "192.168.0.6"
@@ -9,7 +10,7 @@ ADDRESS = "192.168.0.6"
 CLUSTER: ClusterMap = {
     "qrm_rf0": (19, {"io1": [0, 1]}),
     "qrm_rf1": (20, {"io1": [2, 3, 4]}),
-    "qcm_rf0": (13, {1: [4], 2: [Twpa()]}),
+    "qcm_rf0": (13, {1: [4]}),
     "qcm_rf1": (15, {1: [2], 2: [3]}),
     "qcm_rf2": (17, {1: [0], 2: [1]}),
     "qcm0": (
@@ -35,14 +36,13 @@ def create() -> Hardware:
         CLUSTER,
         qubits,
         couplers=tunable_couplers,
-        twpa_pumps={i: "twpa" for i in qubits},
     )
     for q in qubits.values():
         for channel in q.drive_extra.values():
             controller.channels[channel] = controller.channels[q.drive].model_copy()
 
     return Hardware(
-        instruments={"qblox": controller},
+        instruments={"qblox": controller, "twpa": SGS100A(address="192.168.0.35", turn_off_on_disconnect=False)},
         qubits=qubits,
         couplers=tunable_couplers,
     )
