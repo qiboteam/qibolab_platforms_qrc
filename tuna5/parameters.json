@@ -47,7 +47,7 @@
         "1/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5464698606.0,
+            "frequency": 5464707923.0,
             "scale_q": 0.9956478476524353,
             "phase_q": -0.24337244358467316
         },
@@ -155,7 +155,7 @@
         "3/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5565031408.0,
+            "frequency": 5565043008.0,
             "scale_q": 1.0101978778839111,
             "phase_q": -0.09723598117329288
         },
@@ -228,7 +228,7 @@
         "4/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5680077105.0,
+            "frequency": 5680082918.0,
             "scale_q": 1.0092923641204834,
             "phase_q": -0.29625696387924866
         },
@@ -288,12 +288,12 @@
         "qcm_rf2/o1/lo": {
             "kind": "oscillator",
             "frequency": 5255260000.0,
-            "power": -6.0
+            "power": -2.0
         },
         "qcm_rf2/o2/lo": {
             "kind": "oscillator",
             "frequency": 5396077000.0,
-            "power": -8.0
+            "power": -4.0
         },
         "coupler_0/flux": {
             "latency": 0.0,
@@ -368,12 +368,12 @@
                         "0/drive",
                         {
                             "kind": "pulse",
-                            "duration": 100.0,
-                            "amplitude": 0.14219136464944732,
+                            "duration": 16.0,
+                            "amplitude": 0.5675,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
-                                "beta": -2.0244497383549196
+                                "beta": -1.6800140166795168
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -387,7 +387,7 @@
                         {
                             "kind": "pulse",
                             "duration": 80.0,
-                            "amplitude": 0.33950370942513014,
+                            "amplitude": 0.2142,
                             "envelope": {
                                 "kind": "rectangular"
                             },
@@ -425,12 +425,12 @@
                         "1/drive",
                         {
                             "kind": "pulse",
-                            "duration": 100.0,
-                            "amplitude": 0.15546744620838893,
+                            "duration": 16.0,
+                            "amplitude": 0.6213844514727006,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
-                                "beta": -1.565098024366103
+                                "beta": -0.9957513077251089
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -444,7 +444,7 @@
                         {
                             "kind": "pulse",
                             "duration": 80.0,
-                            "amplitude": 0.34451945620400154,
+                            "amplitude": 0.2174,
                             "envelope": {
                                 "kind": "rectangular"
                             },
@@ -484,12 +484,12 @@
                         "2/drive",
                         {
                             "kind": "pulse",
-                            "duration": 100.0,
-                            "amplitude": 0.12030742930431602,
+                            "duration": 16.0,
+                            "amplitude": 0.7612125845846348,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
-                                "beta": -1.4106284971562728
+                                "beta": -0.7639275680538768
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -541,12 +541,12 @@
                         "3/drive",
                         {
                             "kind": "pulse",
-                            "duration": 100.0,
-                            "amplitude": 0.12363053852405018,
+                            "duration": 16.0,
+                            "amplitude": 0.7715796878111059,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -1.324830410202521
+                                "beta": -0.7134629887913202
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -598,12 +598,12 @@
                         "4/drive",
                         {
                             "kind": "pulse",
-                            "duration": 100.0,
-                            "amplitude": 0.11096625447490314,
+                            "duration": 16.0,
+                            "amplitude": 0.6996762338357944,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
-                                "beta": -0.17232579104382262
+                                "beta": -0.26183095254963074
                             },
                             "relative_phase": 0.0,
                             "chirp": null
