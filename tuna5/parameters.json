@@ -34,8 +34,8 @@
             "kind": "acquisition",
             "delay": 579.0,
             "smearing": 0.0,
-            "threshold": 0.000027958811908087425,
-            "iq_angle": -3.03195380138253,
+            "threshold": -0.000011728166054096382,
+            "iq_angle": 3.0914396163272926,
             "kernel": null
         },
         "0/flux": {
@@ -69,8 +69,8 @@
             "kind": "acquisition",
             "delay": 579.0,
             "smearing": 0.0,
-            "threshold": -0.00005983040829875281,
-            "iq_angle": -0.46240765995631244,
+            "threshold": -0.00006593695193615901,
+            "iq_angle": -0.17899608377423212,
             "kernel": null
         },
         "1/flux": {
@@ -104,8 +104,8 @@
             "kind": "acquisition",
             "delay": 242.0,
             "smearing": 0.0,
-            "threshold": 2.7630748149518988e-6,
-            "iq_angle": 0.7702132191119484,
+            "threshold": 0.00001142641742316978,
+            "iq_angle": 0.36263997687669364,
             "kernel": null
         },
         "2/flux": {
@@ -177,8 +177,8 @@
             "kind": "acquisition",
             "delay": 242.0,
             "smearing": 0.0,
-            "threshold": -0.000017676574549343453,
-            "iq_angle": -3.048757812633741,
+            "threshold": -0.00004079957546626505,
+            "iq_angle": 2.163800109345597,
             "kernel": null
         },
         "3/flux": {
@@ -250,8 +250,8 @@
             "kind": "acquisition",
             "delay": 579.0,
             "smearing": 0.0,
-            "threshold": -0.00004615689668145161,
-            "iq_angle": -0.5845146941745056,
+            "threshold": -0.00005684496523089769,
+            "iq_angle": -1.3776839962325294,
             "kernel": null
         },
         "4/flux": {
@@ -267,7 +267,7 @@
         },
         "qrm_rf1/o1/lo": {
             "kind": "oscillator",
-            "frequency": 7777000000.0,
+            "frequency": 7655000000.0,
             "power": -18.0
         },
         "qcm_rf0/o1/lo": {
@@ -403,12 +403,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 3000.0
+                                "duration": 4000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 2000.0,
-                                "amplitude": 0.13999999999999999,
+                                "duration": 4000.0,
+                                "amplitude": 0.08,
                                 "envelope": {
                                     "kind": "rectangular"
                                 },
@@ -460,12 +460,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 3000.0
+                                "duration": 4000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 2000.0,
-                                "amplitude": 0.12,
+                                "duration": 4000.0,
+                                "amplitude": 0.17,
                                 "envelope": {
                                     "kind": "gaussian_square",
                                     "risefall": 0,
@@ -519,12 +519,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 3000.0
+                                "duration": 4000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 2000.0,
-                                "amplitude": 0.16,
+                                "duration": 4000.0,
+                                "amplitude": 0.14,
                                 "envelope": {
                                     "kind": "rectangular"
                                 },
@@ -576,12 +576,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 3000.0
+                                "duration": 4000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 2000.0,
-                                "amplitude": 0.08,
+                                "duration": 4000.0,
+                                "amplitude": 0.05,
                                 "envelope": {
                                     "kind": "rectangular"
                                 },
@@ -633,12 +633,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 3000.0
+                                "duration": 4000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 2000.0,
-                                "amplitude": 0.3,
+                                "duration": 4000.0,
+                                "amplitude": 0.2,
                                 "envelope": {
                                     "kind": "gaussian_square",
                                     "risefall": 0,
