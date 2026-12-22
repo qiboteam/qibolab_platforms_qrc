@@ -12,7 +12,7 @@
         "0/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5342142335.0,
+            "frequency": 5343897000.0,
             "scale_q": 0.9908291101455688,
             "phase_q": -0.42407148552450746
         },
@@ -26,7 +26,7 @@
         "0/probe": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 7088600000.0,
+            "frequency": 7088794329.523345,
             "scale_q": 1.0099543333053589,
             "phase_q": 0.09160866353330661
         },
@@ -34,8 +34,8 @@
             "kind": "acquisition",
             "delay": 579.0,
             "smearing": 0.0,
-            "threshold": 0.00001354181669506323,
-            "iq_angle": 2.3882925344267054,
+            "threshold": 0.000027958811908087425,
+            "iq_angle": -3.03195380138253,
             "kernel": null
         },
         "0/flux": {
@@ -47,7 +47,7 @@
         "1/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5395954485.0,
+            "frequency": 5397036643.0,
             "scale_q": 0.9956478476524353,
             "phase_q": -0.24337244358467316
         },
@@ -61,7 +61,7 @@
         "1/probe": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 7278433697.9,
+            "frequency": 7277183697.882848,
             "scale_q": 1.0223498344421387,
             "phase_q": 0.34445531934069346
         },
@@ -69,8 +69,8 @@
             "kind": "acquisition",
             "delay": 579.0,
             "smearing": 0.0,
-            "threshold": -0.000013668155426648752,
-            "iq_angle": -1.756608859300348,
+            "threshold": -0.00005983040829875281,
+            "iq_angle": -0.46240765995631244,
             "kernel": null
         },
         "1/flux": {
@@ -82,9 +82,9 @@
         "2/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5527012396.0,
-            "scale_q": 0.9810464382171631,
-            "phase_q": -0.46973477794430585
+            "frequency": 5527159806.300808,
+            "scale_q": 1.0,
+            "phase_q": 0.0
         },
         "2/drive/(1, 2)": {
             "latency": 0.0,
@@ -96,7 +96,7 @@
         "2/probe": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 7477072923.7,
+            "frequency": 7479072923.677838,
             "scale_q": 1.0025415420532227,
             "phase_q": -0.19758757786111267
         },
@@ -104,8 +104,8 @@
             "kind": "acquisition",
             "delay": 242.0,
             "smearing": 0.0,
-            "threshold": -0.00008133427366195305,
-            "iq_angle": -1.357532781875246,
+            "threshold": 2.7630748149518988e-6,
+            "iq_angle": 0.7702132191119484,
             "kernel": null
         },
         "2/flux": {
@@ -155,7 +155,7 @@
         "3/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5564253928.0,
+            "frequency": 5564218463.0,
             "scale_q": 1.0101978778839111,
             "phase_q": -0.09723598117329288
         },
@@ -169,7 +169,7 @@
         "3/probe": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 7680969256.1,
+            "frequency": 7680969256.07003,
             "scale_q": 0.9989033937454224,
             "phase_q": 0.03901263016381395
         },
@@ -177,8 +177,8 @@
             "kind": "acquisition",
             "delay": 242.0,
             "smearing": 0.0,
-            "threshold": -0.00001852110988731661,
-            "iq_angle": 2.1550062944856303,
+            "threshold": -0.000017676574549343453,
+            "iq_angle": -3.048757812633741,
             "kernel": null
         },
         "3/flux": {
@@ -228,7 +228,7 @@
         "4/drive": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 5680149088.0,
+            "frequency": 5680087664.0,
             "scale_q": 1.0092923641204834,
             "phase_q": -0.29625696387924866
         },
@@ -242,7 +242,7 @@
         "4/probe": {
             "latency": 0.0,
             "kind": "iq",
-            "frequency": 7878736153.2,
+            "frequency": 7877736153.247141,
             "scale_q": 1.00790274143219,
             "phase_q": 0.2840881819103496
         },
@@ -250,8 +250,8 @@
             "kind": "acquisition",
             "delay": 579.0,
             "smearing": 0.0,
-            "threshold": 0.000012029889943132994,
-            "iq_angle": 2.681775184577359,
+            "threshold": -0.00004615689668145161,
+            "iq_angle": -0.5845146941745056,
             "kernel": null
         },
         "4/flux": {
@@ -267,7 +267,7 @@
         },
         "qrm_rf1/o1/lo": {
             "kind": "oscillator",
-            "frequency": 7655000000.0,
+            "frequency": 7777000000.0,
             "power": -18.0
         },
         "qcm_rf0/o1/lo": {
@@ -369,7 +369,7 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.5357,
+                            "amplitude": 0.5646447576816876,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
@@ -403,12 +403,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 4000.0
+                                "duration": 3000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 4000.0,
-                                "amplitude": 0.08,
+                                "duration": 2000.0,
+                                "amplitude": 0.13999999999999999,
                                 "envelope": {
                                     "kind": "rectangular"
                                 },
@@ -426,7 +426,7 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.6747,
+                            "amplitude": 0.6929450056947106,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
@@ -460,12 +460,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 4000.0
+                                "duration": 3000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 4000.0,
-                                "amplitude": 0.08,
+                                "duration": 2000.0,
+                                "amplitude": 0.12,
                                 "envelope": {
                                     "kind": "gaussian_square",
                                     "risefall": 0,
@@ -485,7 +485,7 @@
                         {
                             "kind": "pulse",
                             "duration": 60.0,
-                            "amplitude": 0.3618,
+                            "amplitude": 0.36481940600221663,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
@@ -519,12 +519,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 4000.0
+                                "duration": 3000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 4000.0,
-                                "amplitude": 0.1,
+                                "duration": 2000.0,
+                                "amplitude": 0.16,
                                 "envelope": {
                                     "kind": "rectangular"
                                 },
@@ -542,7 +542,7 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.3073384,
+                            "amplitude": 0.31136720376289373,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
@@ -576,12 +576,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 4000.0
+                                "duration": 3000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 4000.0,
-                                "amplitude": 0.04,
+                                "duration": 2000.0,
+                                "amplitude": 0.08,
                                 "envelope": {
                                     "kind": "rectangular"
                                 },
@@ -599,11 +599,11 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.3488689,
+                            "amplitude": 0.35849035108026106,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.2,
-                                "beta": -0.1666667
+                                "beta": -0.23856596030280172
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -633,12 +633,12 @@
                             "kind": "readout",
                             "acquisition": {
                                 "kind": "acquisition",
-                                "duration": 4000.0
+                                "duration": 3000.0
                             },
                             "probe": {
                                 "kind": "pulse",
-                                "duration": 4000.0,
-                                "amplitude": 0.22,
+                                "duration": 2000.0,
+                                "amplitude": 0.3,
                                 "envelope": {
                                     "kind": "gaussian_square",
                                     "risefall": 0,
